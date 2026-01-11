@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Contact | Enviro GIS Academy</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="assets/img/logo.png" type="image/svg+xml"/>
+  <meta name="description" content="Enviro GIS Academy - training in GIS, Remote Sensing, AERMOD and environmental urban planning."/>
+</head>
+<body>
+
+<div class="topstrip">
+  <div class="container">
+    <div>📞 9990382797 &nbsp;|&nbsp; ✉️ bhupendrakumarsaroj@gmail.com</div>
+    <div>GIS • Remote Sensing • AERMOD • Urban Planning</div>
+  </div>
+</div>
+<div class="navbar">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" width="72" height="72" alt="Logo"/>
+      <div>
+        <b>Enviro GIS Academy</b>
+        <small>Learn • Practice • Build Career</small>
+      </div>
+    </a>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <div class="links" id="navlinks">
+      <a href="index.html" >Home</a>
+      <a href="about.html" >About</a>
+      <a href="courses.html" >Academics</a>
+      <a href="admissions.html" >Admissions</a>
+      <a href="director-message.html">Director Message</a>
+      <a href="vlogs.html" >Vlogs</a>
+      <a href="blog.html" >Blog</a>
+      <a href="contact.html" style="background:var(--soft)">Contact</a>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn" href="contact.html">Online Registration</a>
+      <a class="btn primary" href="courses.html">Explore Programs</a>
+    </div>
+  </div>
+</div>
+
+
+<div class="section">
+  <div class="container grid2">
+    <div class="card">
+      <h2 style="margin-top:0">Contact</h2>
+      <p class="sub">For registration, collaborations and training programs — connect with us.</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://wa.me/919990382797" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" href="mailto:bhupendrakumarsaroj@gmail.com">Email</a>
+      </div>
+      <hr class="sep" style="border-top:1px solid var(--border)"/>
+      <form name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact"/>
+        <input name="name" placeholder="Your Name" required/>
+        <input type="email" name="email" placeholder="Your Email" required/>
+        <input name="phone" placeholder="Phone / WhatsApp"/>
+        <textarea name="message" placeholder="Write your message..." required></textarea>
+        <button class="btn primary" type="submit">Send</button>
+        <div class="notice">Netlify form submissions show in Dashboard → Forms.</div>
+      </form>
+    </div>
+
+    <div class="card flat">
+      <h3>Contact Details</h3>
+      <p class="sub" style="margin-top:0">
+        📞 <a href="tel:+919990382797">9990382797</a><br/>
+        ✉️ <a href="mailto:bhupendrakumarsaroj@gmail.com">bhupendrakumarsaroj@gmail.com</a>
+      </p>
+      <div class="banner">
+        <h3 style="margin:0 0 8px">Office Hours</h3>
+        <p class="sub" style="margin:0">Mon–Sat: 10:00 AM – 6:00 PM</p>
+      </div>
+      <div class="banner" style="margin-top:14px">
+        <h3 style="margin:0 0 8px">Location</h3>
+        <p class="sub" style="margin:0">India</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="footer">
+  <div class="container">
+    <div class="footergrid">
+      <div>
+        <div class="team" style="gap:12px">
+          <img src="assets/img/logo.png" width="72" height="72" alt="Logo"/>
+          <div>
+            <div style="font-weight:900;font-size:18px">Enviro GIS Academy</div>
+            <div class="muted">Environment • GIS • Remote Sensing • AERMOD • Urban Planning</div>
+          </div>
+        </div>
+        <hr class="sep"/>
+        <div class="muted">© <span id="y"></span> Enviro GIS Academy. All Rights Reserved.</div>
+      </div>
+      <div>
+        <div style="font-weight:900;margin-bottom:10px">Quick Links</div>
+        <div class="muted" style="display:grid;gap:8px">
+          <a href="courses.html">Academics</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="vlogs.html">Vlogs</a>
+          <a href="blog.html">Blog</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-weight:900;margin-bottom:10px">Contact</div>
+        <div class="muted" style="display:grid;gap:8px">
+          <a href="tel:+919990382797">📞 9990382797</a>
+          <a href="mailto:bhupendrakumarsaroj@gmail.com">✉️ bhupendrakumarsaroj@gmail.com</a>
+          <div>India</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="float">
+  <a class="wa" href="https://wa.me/919990382797" target="_blank" rel="noopener" title="WhatsApp">💬</a>
+  <a class="mail" href="mailto:bhupendrakumarsaroj@gmail.com" title="Email">✉️</a>
+</div>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+
+
+<script>
+const btn=document.querySelector('.hamburger');
+const nav=document.getElementById('navlinks');
+if(btn && nav){
+  btn.addEventListener('click', ()=>{
+    nav.classList.toggle('open');
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+  });
+}
+</script>
+</body>
+</html>

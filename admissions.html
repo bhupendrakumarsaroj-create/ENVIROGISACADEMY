@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Admissions | Enviro GIS Academy</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="assets/img/logo.png" type="image/svg+xml"/>
+  <meta name="description" content="Enviro GIS Academy - training in GIS, Remote Sensing, AERMOD and environmental urban planning."/>
+</head>
+<body>
+
+<div class="topstrip">
+  <div class="container">
+    <div>📞 9990382797 &nbsp;|&nbsp; ✉️ bhupendrakumarsaroj@gmail.com</div>
+    <div>GIS • Remote Sensing • AERMOD • Urban Planning</div>
+  </div>
+</div>
+<div class="navbar">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" width="72" height="72" alt="Logo"/>
+      <div>
+        <b>Enviro GIS Academy</b>
+        <small>Learn • Practice • Build Career</small>
+      </div>
+    </a>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <div class="links" id="navlinks">
+      <a href="index.html" >Home</a>
+      <a href="about.html" >About</a>
+      <a href="courses.html" >Academics</a>
+      <a href="admissions.html" style="background:var(--soft)">Admissions</a>
+      <a href="director-message.html">Director Message</a>
+      <a href="vlogs.html" >Vlogs</a>
+      <a href="blog.html" >Blog</a>
+      <a href="contact.html" >Contact</a>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn" href="contact.html">Online Registration</a>
+      <a class="btn primary" href="courses.html">Explore Programs</a>
+    </div>
+  </div>
+</div>
+
+
+<div class="section">
+  <div class="container">
+    <h2>Admissions</h2>
+    <p class="sub">Follow the steps below to register for programs.</p>
+
+    <div class="grid2">
+      <div class="card">
+        <div class="icon">1</div>
+        <h3>Choose a Program</h3>
+        <p class="sub">Select your course from Academics and review syllabus & batch schedule.</p>
+      </div>
+      <div class="card">
+        <div class="icon">2</div>
+        <h3>Online Registration</h3>
+        <p class="sub">Submit your details using the online form (below) or WhatsApp.</p>
+      </div>
+      <div class="card">
+        <div class="icon">3</div>
+        <h3>Fee Confirmation</h3>
+        <p class="sub">We will share payment details and confirm your seat.</p>
+      </div>
+      <div class="card">
+        <div class="icon">4</div>
+        <h3>Start Learning</h3>
+        <p class="sub">Join classes and complete assignments for certification.</p>
+      </div>
+    </div>
+
+    <div class="section" style="padding:28px 0 0">
+      <div class="container">
+        <div class="card">
+          <h3>Online Registration Form</h3>
+          <form name="admissions" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="admissions"/>
+            <input name="name" placeholder="Full Name" required/>
+            <input name="phone" placeholder="Phone / WhatsApp" required/>
+            <input type="email" name="email" placeholder="Email" required/>
+            <label class="notice" style="font-weight:800;color:#334155">Select Program</label>
+<select name="program" id="program" required>
+  <option value="" selected disabled>-- Select Program --</option>
+  <option value="Geoinformatics">Professional Certification – Geoinformatics (GIS & Remote Sensing) (ArcMap & QGIS)</option>
+  <option value="AERMOD">AERMOD Air Dispersion Modeling</option>
+  <option value="UrbanGIS">Urban Planning GIS</option>
+  <option value="EIA">GIS in EIA</option>
+</select>
+            <textarea name="message" placeholder="Any query (optional)"></textarea>
+            <button class="btn primary" type="submit">Submit Registration</button>
+            <div class="notice">Form submissions will appear in your Netlify dashboard → Forms.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="footer">
+  <div class="container">
+    <div class="footergrid">
+      <div>
+        <div class="team" style="gap:12px">
+          <img src="assets/img/logo.png" width="72" height="72" alt="Logo"/>
+          <div>
+            <div style="font-weight:900;font-size:18px">Enviro GIS Academy</div>
+            <div class="muted">Environment • GIS • Remote Sensing • AERMOD • Urban Planning</div>
+          </div>
+        </div>
+        <hr class="sep"/>
+        <div class="muted">© <span id="y"></span> Enviro GIS Academy. All Rights Reserved.</div>
+      </div>
+      <div>
+        <div style="font-weight:900;margin-bottom:10px">Quick Links</div>
+        <div class="muted" style="display:grid;gap:8px">
+          <a href="courses.html">Academics</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="vlogs.html">Vlogs</a>
+          <a href="blog.html">Blog</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-weight:900;margin-bottom:10px">Contact</div>
+        <div class="muted" style="display:grid;gap:8px">
+          <a href="tel:+919990382797">📞 9990382797</a>
+          <a href="mailto:bhupendrakumarsaroj@gmail.com">✉️ bhupendrakumarsaroj@gmail.com</a>
+          <div>India</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="float">
+  <a class="wa" href="https://wa.me/919990382797" target="_blank" rel="noopener" title="WhatsApp">💬</a>
+  <a class="mail" href="mailto:bhupendrakumarsaroj@gmail.com" title="Email">✉️</a>
+</div>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+
+
+<script>
+const btn=document.querySelector('.hamburger');
+const nav=document.getElementById('navlinks');
+if(btn && nav){
+  btn.addEventListener('click', ()=>{
+    nav.classList.toggle('open');
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+  });
+}
+</script>
+</body>
+</html>
